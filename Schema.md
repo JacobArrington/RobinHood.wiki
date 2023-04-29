@@ -1,0 +1,1 @@
+![schema](https://res.cloudinary.com/dfnqaxcck/image/upload/v1682802875/rh_schema_ryywab.png)
