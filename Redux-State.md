@@ -1,6 +1,6 @@
 # Example Redux State
 
-```json
+```javascript
 {
     "session": {
         1:{
